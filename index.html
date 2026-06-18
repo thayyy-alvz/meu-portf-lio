@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <!--arquivo de conexão css-->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!--link para fonte do google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+</head>
+<body>
+
+    <!--menu de navegação--> 
+    <div class="menu" id="menu">
+        <ul id="menu-list">
+            <li><a href="#inicio"class="menu-item">Home</a></li>
+            <li><a href="#formacao"class="menu-item">Formação</a></li>
+            <li><a href="#portfolio"class="menu-item">Portfólio</a></li>
+            <li><a href="#contato"class="menu-item">Contato</a></li>
+        </ul>
+    </div>
+
+    <!--seção Home-->
+    <section id="inicio">
+
+        <div class="apresentacao">
+            
+            <!--minha foto de apresentação -->
+            <img src="image/eu.jpeg" alt="Minha foto">
+
+
+            <!--texto de apresentação-->
+            <div class="texto-apresentacao">
+                <h1>Olá, eu sou a Thayane Alves</h1>
+                <p>Tenho 22 anos, moro em Nova Iguaçu - RJ e atualmente atuo na área de implantação de sistemas,
+        auxiliando empresas na configuração e utilização de soluções ERP.
+        Tenho interesse por tecnologia, organização de processos e melhoria
+        contínua, buscando sempre aprender novas ferramentas e expandir meus
+        conhecimentos na área de sistemas e desenvolvimento.</p> <br>
+                 <p> Nas horas vagas, gosto de ouvir música, assistir séries e filmes, jogar com amigos,
+        sair com meus amigos para aproveitar o dia na praia.Adoro ir para festivais e eventos.
+        Também tenho interesse em desenvolvimento web e estou constantemente
+        buscando aprender mais.</p>
+            </div>
+        </div>
+    </section>
+
+         <!--seção de Formação-->
+    <section id="formacao">
+
+    
+            <h1>Formação</h1>
+            
+            <!--cards das formações-->
+           <div class="card">
+            <h3>Cursos Complementares</h3>  
+            <ul>
+                <li>Python</li>
+                <li>HTML e CSS</li>
+                <li>Implantação de Sistemas ERP</li>
+            </ul>
+            </div>
+
+
+            <div class="card">
+            <h3>Idiomas</h3>
+            <ul>
+                <li>Português</li>
+                <li>Inglês Intermediário</li>
+            </ul>
+            </div>
+
+            <div class="card">
+            <h3>Graduação</h3>
+            <ul>
+                <li>Bacharelado em Engenharia de Software - Centro Universitário Internacional UNINTER (em andamento)</li>
+            </ul>
+            </div>
+
+    </section>
+
+        <!--seção de portfólio-->
+    <section id="portfolio">
+
+        <h1>Portfólio</h1> 
+
+        <div class="projetos">
+
+            <!--cards dos meus projetos-->
+        <div class="card-portfolio">
+            <h3>Agenda de Contatos</h3>
+            <p>Sistema simples em Python para cadastro e consulta de contatos.</p>
+            <a href="https://github.com/thayyy-alvz/agenda.git" target="_blank" class="botao-git">Ver projeto no GitHub</a>
+         </div>
+
+            <div class="card-portfolio">
+                <h3>Loja de Madeiras</h3>
+                <p>Sistema em Python para compras de produtos de madeira.</p>   
+                <a href="https://github.com/thayyy-alvz/madereira.git" target="_blank" class="botao-git">Ver projeto no GitHub</a>
+            </div>
+
+             <div class="card-portfolio">
+                <h3>Pizzaria</h3>
+                <p>Sistema para pedidos de uma pizzaria.</p><br>
+                <a href="https://github.com/thayyy-alvz/pizzaria.git" target="_blank" class="botao-git">Ver projeto no GitHub</a>
+            </div>
+            </div>
+    </section>
+
+        <!--seção de contato-->
+    <section id="contato">
+        <div class="contato-container">
+            <h1>Contato</h1>
+            <h3>Preencha o formulário abaixo para entrar em contato:</h3>
+
+
+            <!--formulário-->
+            <form id="formContato">
+             <label for="nome">Nome</label>
+             <input type="text" id="nome" name="nome" placeholder="Insira seu nome" required>
+
+             <label for="email">Email</label>
+             <input type="email" id="email" name="email" placeholder="Insira seu email" required>
+
+             <label for="mensagem">Mensagem</label>
+             <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem" required></textarea>
+             <button type="submit">Enviar</button>
+        </form>
+             </div>
+    </section>
+
+    <!--arquivo de ligação para o JavaScript-->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,330 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/*menu fixo no topo*/
+.menu {
+    position: fixed;
+    top:0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+    background-color: black;
+}
+
+
+#menu-list {
+    list-style: none; 
+    display: flex;
+    gap: 30px;
+    padding: 0;
+    margin: 0;
+    
+}
+
+/*links do menu*/
+.menu-item {
+    position: relative;
+    text-decoration: none;
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    padding: 8px 0;
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+/*linha animada embaixo dos links*/
+.menu-item::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0px;
+    width: 0%;
+    height: 2px;
+    background-color: #006400;
+    transition: width 0.3s ease;
+}
+
+
+.menu-item:hover::after {
+    width: 100%;
+}
+
+/*efeito de opacidade nos links menu*/
+#menu-list:hover .menu-item {
+    opacity: 0.3;
+}
+
+#menu-list .menu-item:hover {
+    opacity: 1;
+}
+
+/*título*/
+h1{
+    margin: 0;
+    padding: 40px;
+    font-size: 50px;
+   
+}
+
+/*==============apresentação===============*/
+.apresentacao{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    min-height: 80vh;}
+    
+/*foto de apresentação*/
+.apresentacao img {
+    width: 250px;
+    border-radius: 50%;
+    margin-top: 150px;
+    
+}
+
+/*caixa de texto*/
+.texto-apresentacao{
+    max-width: 800px;
+    margin-top: 60px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/*seção inicial*/
+#inicio {
+    background-color:#A9A9A9;
+    font-size: 20px;
+    min-height: 100vh;
+}
+/* cor de fundo geral*/
+body {
+    background-color: #A9A9A9;
+}
+
+/*=================formação==================*/
+#formacao {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 50px 20px;
+
+}
+
+/*titulo da formação*/
+#formacao h1 {
+    text-align: center;
+    margin-bottom: 5px;
+    font-size: 60px;
+}
+
+/*cards da formação*/
+.card {
+    background-color: #fff;
+    padding:20px;
+    margin-bottom: 10px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+/*efeito ao passar ao mouse*/
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/*titulo do card*/
+.card h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+/*estlização da lista*/
+.card ul {
+    padding: 0;
+    list-style-position: inside;
+    text-align: center;
+
+}
+
+.card li {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+.card p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/*muda a cor das bolinhas da lista*/
+li::marker {
+    color:#006400
+}
+
+/*=======================Portfólio=======================*/
+
+#portfolio {
+    text-align: center;
+}
+
+/*container dos projetos*/
+.projetos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap:wrap;
+}
+
+#portfolio h1 {
+    margin-bottom: 50px;
+}
+
+.card-portfolio h3 {
+    margin-bottom: 25px;
+}
+
+
+.card-portfolio p {
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+/*cards do projeto*/
+.card-portfolio {
+    width: 300px;
+    background-color: #fff;
+    color:black;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/*efeito ao passar o mouse*/
+.card-portfolio:hover {
+    transform: translateY(-5px);
+}
+
+/*botão de link pro GitHub*/
+.botao-git {
+    display: inline-block;
+    background-color: #006400;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/*efeito ao passar o mouse no botão*/
+.botao-git:hover {
+    background-color: #004d00;
+    transform: scale(1.05);
+}
+
+
+/*=================contato==================*/
+#contato {
+    padding: 50px 20px;
+}
+
+/*titulo*/
+#contato h1 { 
+    text-align: center;
+}
+
+#contato h3 {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+/*formulário*/
+#formContato {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/*campos do formulário*/
+input, textarea {
+ width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background-color: #f0f0f0;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+/* botão de enviar*/
+button {
+    background-color: #006400;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 20px;
+     
+}
+
+button:hover {
+    background-color: #004d00;
+}
+
+/*labels*/
+#formContato label {
+    display: block;
+    margin-bottom: 15px;
+    margin-top: 18px;
+    font-weight: bold;
+    text-align: left;
+}
+
+
+/*resposividade mobile*/
+@media (max-width: 768px) {
+
+    .apresentacao {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .apresentacao img {
+        width: 180px;
+        margin-top: 100px;
+    }
+
+    .texto-apresentacao {
+        margin-top: 0;
+        max-width: 100%;
+    }
+
+    .texto-apresentacao h1 {
+        font-size: 40px;
+        padding: 20px;
+    }
+
+    #menu-list {
+        gap: 15px;
+        font-size: 14px;
+    }
+}
